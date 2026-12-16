@@ -4,6 +4,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; script-src 'self' https://cdnjs.cloudflare.com; style-src 'self' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src 'self' https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data:; connect-src 'self' https://api.web3forms.com; form-action 'self' https://api.web3forms.com; base-uri 'self'; object-src 'none';">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="google-site-verification" content="Y7hjmZ2ADey3VupDdt3BsJUd8L1FdYZClkGbjgR2K6U" />
     <title>Valand Deep | IT Engineer, Developer & Co-Founder</title>
     <meta name="description"
@@ -14,10 +17,11 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
-        rel="stylesheet">
+        rel="stylesheet" referrerpolicy="no-referrer">
 
     <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        referrerpolicy="no-referrer">
 
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css">
@@ -81,7 +85,6 @@
                 <a href="https://www.instagram.com/_valand_deep_2406?igsh=MTJ5bGFlYXE3dmQ0aA==" target="_blank"
                     rel="noopener noreferrer" aria-label="Professional Instagram"><i
                         class="fa-brands fa-instagram"></i></a>
-                <a href="mailto:valanddeep46@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
             </div>
         </div>
     </aside>
@@ -303,7 +306,7 @@
                     <!-- Project 1: Personal 3D Portfolio -->
                     <article class="project-card glass-panel tilt" data-tilt>
                         <div class="project-header">
-                            <div class="project-type-badge"><i class="fa-solid fa-cube"></i> Web / Frontend</div>
+                            <div class="project-type-badge"><i class="fa-solid fa-cube"></i> Solo Build | Frontend &amp; WebGL | Live</div>
                             <div class="project-links-top">
                                 <a href="#home" class="icon-btn" aria-label="Live Demo"><i
                                         class="fa-solid fa-arrow-up-right-from-square"></i></a>
@@ -312,9 +315,9 @@
                         <div class="project-body">
                             <h3 class="project-title">Personal 3D Interactive Portfolio</h3>
                             <p class="project-desc">
-                                A personal portfolio engineered with Three.js and custom WebGL shaders, featuring
-                                real-time mouse parallax, glassmorphism UI, interactive card tilt, and asynchronous
-                                Web3Forms integration.
+                                Engineered a zero-bloat interactive 3D web experience using Three.js and custom shaders,
+                                featuring real-time mouse parallax, glassmorphism UI, and spam-protected form
+                                submissions without exposing client-side keys.
                             </p>
                             <div class="project-features">
                                 <span><i class="fa-solid fa-check"></i> Responsive on all devices</span>
@@ -336,7 +339,7 @@
                     <!-- Project 2: Smart File Organizer -->
                     <article class="project-card glass-panel tilt" data-tilt>
                         <div class="project-header">
-                            <div class="project-type-badge"><i class="fa-brands fa-python"></i> Python Automation</div>
+                            <div class="project-type-badge"><i class="fa-brands fa-python"></i> Solo Build | Python Automation | GitHub</div>
                             <div class="project-links-top">
                                 <a href="https://github.com/deepo1229/Smart-File-Organizer" target="_blank"
                                     rel="noopener noreferrer" class="icon-btn" aria-label="GitHub Repository"><i
@@ -346,9 +349,8 @@
                         <div class="project-body">
                             <h3 class="project-title">Smart File Organizer</h3>
                             <p class="project-desc">
-                                An automated Python utility script designed to clean messy directories by intelligently
-                                classifying, filtering, and moving files into dedicated category folders based on file
-                                extensions.
+                                Developed an automated Python CLI utility that classifies, filters, and organizes
+                                cluttered directories into structured folders with safe error-handled file operations.
                             </p>
                             <div class="project-features">
                                 <span><i class="fa-solid fa-check"></i> Automated file classification</span>
@@ -357,7 +359,7 @@
                             </div>
                             <div class="project-tech-tags">
                                 <span>Python</span>
-                                <span>OS & File System</span>
+                                <span>OS &amp; File System</span>
                                 <span>Automation</span>
                                 <span>CLI</span>
                             </div>
@@ -366,6 +368,80 @@
                             <a href="https://github.com/deepo1229/Smart-File-Organizer" target="_blank"
                                 rel="noopener noreferrer" class="btn btn-sm btn-primary">
                                 <i class="fa-brands fa-github"></i> View on GitHub
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Dhanush -->
+                    <article class="project-card glass-panel tilt" data-tilt>
+                        <div class="project-header">
+                            <div class="project-type-badge team-badge"><i class="fa-solid fa-microchip"></i> Lampitex Team Build | Hardware &amp; Software | Delivered</div>
+                            <div class="project-links-top">
+                                <a href="https://lampitex.com" target="_blank"
+                                    rel="noopener noreferrer" class="icon-btn" aria-label="Visit Lampitex Digital Solutions"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Dhanush — Workforce &amp; Access Hardware System</h3>
+                            <p class="project-desc">
+                                Contributed technical support and development knowledge as part of the core Lampitex
+                                team to ship an integrated attendance tracking, reporting, and workforce analytics
+                                system.
+                            </p>
+                            <div class="project-features">
+                                <span><i class="fa-solid fa-check"></i> Hardware &amp; software integration</span>
+                                <span><i class="fa-solid fa-check"></i> Attendance tracking &amp; reporting</span>
+                                <span><i class="fa-solid fa-check"></i> Workforce analytics dashboard</span>
+                            </div>
+                            <div class="project-tech-tags">
+                                <span>Hardware &amp; IoT</span>
+                                <span>Access Control</span>
+                                <span>Reporting</span>
+                                <span>Workforce Analytics</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://lampitex.com" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Lampitex Solutions
+                            </a>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Vadodara IoT & Mobile Deployments -->
+                    <article class="project-card glass-panel tilt" data-tilt>
+                        <div class="project-header">
+                            <div class="project-type-badge team-badge"><i class="fa-solid fa-network-wired"></i> Lampitex Team Builds | IoT &amp; Mobile | In Progress</div>
+                            <div class="project-links-top">
+                                <a href="https://lampitex.com" target="_blank"
+                                    rel="noopener noreferrer" class="icon-btn" aria-label="Visit Lampitex Digital Solutions"><i
+                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-body">
+                            <h3 class="project-title">Vadodara IoT &amp; Mobile Deployments</h3>
+                            <p class="project-desc">
+                                Collaborating with the Lampitex engineering team to support development and testing
+                                across three active client builds—a smart metering network, smart home automation, and
+                                a campus food ordering app.
+                            </p>
+                            <div class="project-features">
+                                <span><i class="fa-solid fa-check"></i> Smart metering network</span>
+                                <span><i class="fa-solid fa-check"></i> Smart home automation</span>
+                                <span><i class="fa-solid fa-check"></i> Campus food ordering app</span>
+                            </div>
+                            <div class="project-tech-tags">
+                                <span>IoT Systems</span>
+                                <span>Smart Metering</span>
+                                <span>Home Automation</span>
+                                <span>Mobile App</span>
+                            </div>
+                        </div>
+                        <div class="project-footer">
+                            <a href="https://lampitex.com" target="_blank"
+                                rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Lampitex Solutions
                             </a>
                         </div>
                     </article>
@@ -385,15 +461,14 @@
                     <div class="experience-header">
                         <div class="exp-title-area">
                             <span class="exp-badge">Founding Team</span>
-                            <h3 class="exp-role">Co-Founder</h3>
-                            <h4 class="exp-company">Lampitex Digital Solutions</h4>
+                            <h3 class="exp-role">Co-Founder — Lampitex Digital Solutions</h3>
                             <span class="exp-location"><i class="fa-solid fa-location-dot"></i> Gujarat, India</span>
                         </div>
                         <div class="exp-external-ref">
-                            <a href="https://lampitex-digital-solutions.vercel.app/" target="_blank"
+                            <a href="https://lampitex.com" target="_blank"
                                 rel="noopener noreferrer" class="company-ref-pill"
                                 title="Visit Lampitex Digital Solutions">
-                                <span>lampitex-digital-solutions.vercel.app</span>
+                                <span>lampitex.com</span>
                                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                             </a>
                         </div>
@@ -401,9 +476,10 @@
 
                     <div class="experience-content">
                         <p class="exp-intro">
-                            As a Co-Founder at Lampitex Digital Solutions, I help lead technical initiatives for a
-                            Gujarat-rooted technology agency founded on delivering sustainable, high-caliber digital and
-                            hardware solutions for Indian businesses.
+                            Co-founded a 3-person engineering agency delivering custom software, mobile apps,
+                            AI/WhatsApp workflows, and IoT systems across India. Collaborate closely within the core
+                            team to support technical architecture, contribute programming and problem-solving
+                            knowledge, and assist in building reliable, security-conscious client solutions.
                         </p>
 
                         <div class="exp-key-responsibilities">
@@ -523,11 +599,35 @@
                     <div class="milestone-card glass-panel">
                         <div class="milestone-icon"><i class="fa-solid fa-rocket"></i></div>
                         <div class="milestone-content">
-                            <span class="milestone-tag">Entrepreneurship & Engineering</span>
+                            <span class="milestone-tag">Entrepreneurship &amp; Engineering</span>
                             <h3 class="milestone-title">Co-Founded Lampitex Digital Solutions</h3>
                             <p class="milestone-desc">
-                                Successfully co-founded and launched a technology solutions agency in Gujarat,
-                                translating engineering projects into commercial digital and hardware/IoT solutions.
+                                Helped launch a 3-person Gujarat tech agency, contributing engineering knowledge and
+                                collaborative support across commercial software and IoT deployments.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="milestone-card glass-panel">
+                        <div class="milestone-icon"><i class="fa-solid fa-microchip"></i></div>
+                        <div class="milestone-content">
+                            <span class="milestone-tag">Team Engineering</span>
+                            <h3 class="milestone-title">Team Delivery on Dhanush</h3>
+                            <p class="milestone-desc">
+                                Supported the core team in delivering an end-to-end hardware and software workforce
+                                management system.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="milestone-card glass-panel">
+                        <div class="milestone-icon"><i class="fa-solid fa-code"></i></div>
+                        <div class="milestone-content">
+                            <span class="milestone-tag">Solo Projects</span>
+                            <h3 class="milestone-title">Independent Software Builds</h3>
+                            <p class="milestone-desc">
+                                Designed and shipped a Three.js 3D web portfolio and an open-source Python file
+                                automation tool from scratch.
                             </p>
                         </div>
                     </div>
@@ -536,34 +636,10 @@
                         <div class="milestone-icon"><i class="fa-solid fa-award"></i></div>
                         <div class="milestone-content">
                             <span class="milestone-tag">Academic Progression</span>
-                            <h3 class="milestone-title">GTU B.E. Information Technology</h3>
+                            <h3 class="milestone-title">Academic Engineering Foundation</h3>
                             <p class="milestone-desc">
-                                Consistent progress through rigorous degree coursework, mastering core disciplines
-                                including Data Structures, OS, DBMS, Networks, and Programming.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="milestone-card glass-panel">
-                        <div class="milestone-icon"><i class="fa-brands fa-github"></i></div>
-                        <div class="milestone-content">
-                            <span class="milestone-tag">Open Source & Utility</span>
-                            <h3 class="milestone-title">Smart File Organizer Automation</h3>
-                            <p class="milestone-desc">
-                                Designed, developed, and published an open-source Python automation tool for structured
-                                filesystem workflows and automated file organization.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div class="milestone-card glass-panel">
-                        <div class="milestone-icon"><i class="fa-solid fa-cubes"></i></div>
-                        <div class="milestone-content">
-                            <span class="milestone-tag">Web Development</span>
-                            <h3 class="milestone-title">Interactive 3D Web Experience</h3>
-                            <p class="milestone-desc">
-                                Engineered a complete personal WebGL-powered interactive 3D showcase using Three.js and
-                                modern responsive web standards.
+                                Pursuing a B.E. in Information Technology at GTU with coursework in Operating Systems,
+                                Computer Networks, DBMS, and Data Structures.
                             </p>
                         </div>
                     </div>
@@ -589,22 +665,6 @@
                         </p>
 
                         <div class="contact-detail-items">
-                            <a href="mailto:valanddeep46@gmail.com" class="contact-item">
-                                <div class="item-icon"><i class="fa-solid fa-envelope"></i></div>
-                                <div class="item-info">
-                                    <span class="item-label">Email</span>
-                                    <span class="item-value">valanddeep46@gmail.com</span>
-                                </div>
-                            </a>
-
-                            <a href="tel:+917202841385" class="contact-item">
-                                <div class="item-icon"><i class="fa-solid fa-phone"></i></div>
-                                <div class="item-info">
-                                    <span class="item-label">Phone</span>
-                                    <span class="item-value">+91 72028 41385</span>
-                                </div>
-                            </a>
-
                             <div class="contact-item">
                                 <div class="item-icon"><i class="fa-solid fa-location-dot"></i></div>
                                 <div class="item-info">
@@ -615,7 +675,7 @@
                         </div>
 
                         <div class="contact-socials-box">
-                            <span class="socials-box-title">Social Profiles:</span>
+                            <span class="socials-box-title">Connect Online:</span>
                             <div class="social-pills">
                                 <a href="https://www.linkedin.com/in/valand-deep-01b44a396" target="_blank"
                                     rel="noopener noreferrer" class="social-pill-link">
@@ -625,11 +685,10 @@
                                     class="social-pill-link">
                                     <i class="fa-brands fa-github"></i> GitHub
                                 </a>
-                                <a href="https://www.instagram.com/_valand_deep_2406?igsh=MTJ5bGFlYXE3dmQ0aA=="
-                                    target="_blank" rel="noopener noreferrer" class="social-pill-link">
-                                    <i class="fa-brands fa-instagram"></i> Instagram
+                                <a href="https://lampitex.com" target="_blank" rel="noopener noreferrer"
+                                    class="social-pill-link">
+                                    <i class="fa-solid fa-globe"></i> Lampitex
                                 </a>
-
                             </div>
                         </div>
                     </div>
@@ -642,23 +701,24 @@
                                 value="7b6451e1-526f-44e6-83f1-e6838f727ff6">
                             <input type="hidden" name="subject" value="New Portfolio Contact from Valand Deep Website">
                             <!-- Anti-spam honeypot -->
-                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+                            <input type="checkbox" name="botcheck" class="hidden" hidden tabindex="-1"
+                                aria-hidden="true" autocomplete="off">
 
                             <div class="form-group">
                                 <label for="name">Your Name <span class="required">*</span></label>
-                                <input type="text" id="name" name="name" required placeholder="e.g. John Doe"
-                                    autocomplete="name">
+                                <input type="text" id="name" name="name" required maxlength="100"
+                                    placeholder="e.g. John Doe" autocomplete="name">
                             </div>
 
                             <div class="form-group">
                                 <label for="email">Your Email <span class="required">*</span></label>
-                                <input type="email" id="email" name="email" required placeholder="e.g. john@example.com"
-                                    autocomplete="email">
+                                <input type="email" id="email" name="email" required maxlength="254"
+                                    placeholder="e.g. john@example.com" autocomplete="email">
                             </div>
 
                             <div class="form-group">
                                 <label for="message">Your Message <span class="required">*</span></label>
-                                <textarea id="message" name="message" rows="5" required
+                                <textarea id="message" name="message" rows="5" required maxlength="2000"
                                     placeholder="Write your message or inquiry here..."></textarea>
                             </div>
 
@@ -708,7 +768,8 @@
     </footer>
 
     <!-- Three.js Library from CDN -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"
+        referrerpolicy="no-referrer"></script>
     <!-- Portfolio Main Script -->
     <script src="main.js"></script>
 </body>

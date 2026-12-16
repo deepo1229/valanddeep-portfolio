@@ -905,7 +905,7 @@ body {
    ========================================================================== */
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr));
     gap: 32px;
 }
 
@@ -942,19 +942,25 @@ body {
 .project-header {
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
+    gap: 12px;
     margin-bottom: 20px;
 }
 
 .project-type-badge {
-    font-size: 0.8rem;
+    font-size: 0.78rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 0.8px;
+    line-height: 1.45;
     color: var(--accent-cyan);
     display: inline-flex;
     align-items: center;
     gap: 8px;
+}
+
+.project-type-badge.team-badge {
+    color: var(--accent-copper);
 }
 
 .icon-btn {
@@ -963,6 +969,7 @@ body {
     justify-content: center;
     width: 36px;
     height: 36px;
+    flex-shrink: 0;
     border-radius: 50%;
     background: var(--bg-card);
     border: 1px solid var(--border-glass);
@@ -1547,6 +1554,10 @@ textarea {
     background: rgba(239, 68, 68, 0.12);
     border: 1px solid rgba(239, 68, 68, 0.3);
     color: #ef4444;
+}
+
+.hidden {
+    display: none;
 }
 
 /* ==========================================================================

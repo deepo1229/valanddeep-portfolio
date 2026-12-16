@@ -199,6 +199,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const formStatus = document.getElementById('form-status');
 
     if (contactForm) {
+        let lastSubmitTime = 0;
+
         contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
 
@@ -206,15 +208,38 @@ document.addEventListener('DOMContentLoaded', () => {
             const emailInput = document.getElementById('email');
             const messageInput = document.getElementById('message');
             const accessKeyInput = document.getElementById('access_key');
+            const botcheckInput = contactForm.querySelector('input[name="botcheck"]');
 
-            const name = nameInput.value.trim();
+            // Honeypot check: silently ignore automated bot submissions
+            if (botcheckInput && botcheckInput.checked) {
+                formStatus.textContent = "Thank you! Your message has been sent successfully. I'll get back to you soon.";
+                formStatus.className = 'form-status success show';
+                contactForm.reset();
+                return;
+            }
+
+            // Basic client-side submission cooldown (15 seconds)
+            const now = Date.now();
+            if (now - lastSubmitTime < 15000) {
+                formStatus.textContent = 'Please wait a few seconds before sending another message.';
+                formStatus.className = 'form-status error show';
+                return;
+            }
+
+            const name = nameInput.value.trim().replace(/[\r\n]+/g, ' ');
             const email = emailInput.value.trim();
             const message = messageInput.value.trim();
-            const accessKey = accessKeyInput ? accessKeyInput.value : '';
+            const accessKey = accessKeyInput ? accessKeyInput.value.trim() : '';
 
-            // Simple validation
+            // Validation
             if (!name || !email || !message) {
                 formStatus.textContent = 'Please fill out all required fields.';
+                formStatus.className = 'form-status error show';
+                return;
+            }
+
+            if (name.length > 100 || email.length > 254 || message.length > 2000) {
+                formStatus.textContent = 'Input exceeds maximum allowed length.';
                 formStatus.className = 'form-status error show';
                 return;
             }
@@ -242,6 +267,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     },
                     body: JSON.stringify({
                         access_key: accessKey,
+                        botcheck: false,
                         name: name,
                         email: email,
                         message: message,
@@ -252,6 +278,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 const data = await response.json();
 
                 if (response.ok && data.success) {
+                    lastSubmitTime = Date.now();
                     formStatus.textContent = "Thank you! Your message has been sent successfully. I'll get back to you soon.";
                     formStatus.className = 'form-status success show';
                     contactForm.reset();
@@ -260,7 +287,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             } catch (err) {
                 console.error('Contact form submission error:', err);
-                formStatus.textContent = 'Unable to send message right now. Please email directly at valanddeep46@gmail.com.';
+                formStatus.textContent = 'Unable to send message right now. Please try again later or reach out via LinkedIn.';
                 formStatus.className = 'form-status error show';
             } finally {
                 submitBtn.innerHTML = originalBtnContent;
